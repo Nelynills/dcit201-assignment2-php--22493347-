@@ -2,9 +2,9 @@
 
 **Full name:** Jacqueline Opoku Awuah  
 **Student ID:** 22493347  
-**GitHub repository:** `https://github.com/<your-github-username>/dcit201-assignment2-php-22493347`
+**GitHub repository:** `https://github.com/Nelynills/dcit201-assignment2-php-22493347`
 
-> Before submission, replace `<your-github-username>` with your actual GitHub username and make sure this URL is the exact URL of your public repository.
+
 
 ## Project structure
 
@@ -17,7 +17,6 @@ Each question is self-contained and can be run from its own folder.
 
 ## How to run each question
 
-Make sure PHP 8.1 or later is installed (the assignment uses enums, constructor property promotion, readonly properties and match expressions).
 
 ```bash
 cd q1-encapsulation
@@ -212,15 +211,4 @@ Rejected: Cannot instantiate abstract class ReportExporter
 
 I used ChatGPT as an AI support tool to help interpret the assignment requirements, draft and review parts of the PHP implementation, and prepare explanations and README documentation. I am responsible for reviewing, testing and understanding the submitted work, and I will be able to explain the code during the lab demonstration.
 
-## Final submission checklist
 
-- [ ] Replace the placeholder GitHub username in this README.
-- [ ] Create a **public** repository named `dcit201-assignment2-php-22493347`.
-- [ ] Copy these project files into the repository.
-- [ ] Run all four `index.php` files using PHP and check the actual output on your computer.
-- [ ] Make at least five meaningful commits with clear messages.
-- [ ] Push all commits to GitHub.
-- [ ] Open the repository in a private/incognito browser window to confirm it is public.
-- [ ] Use **Code → Download ZIP** on GitHub.
-- [ ] Open the downloaded ZIP and check that it contains `README.md`, all four question folders and the Question 4 output files.
-- [ ] Upload the ZIP to Sakai before the deadline.
